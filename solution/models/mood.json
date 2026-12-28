@@ -1,0 +1,17 @@
+{
+ "classes": [
+  "calm",
+  "happy",
+  "sad",
+  "angry"
+ ],
+ "size": 96,
+ "bias": [
+  0.0,
+  -1.0,
+  0.0,
+  -1.0
+ ],
+ "arch": "small",
+ "tta": true
+}
